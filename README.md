@@ -17,13 +17,14 @@ illustrative Blender animation; its displayed errors describe the constructed
 animation and are not recorded benchmark policy results. The overview and
 rollout gallery pause each other when playback starts.
 
-The overview loops through an NVIDIA-green RoboBuilder wordmark that unfolds
+The overview loops through an NVIDIA-green invitation that unfolds
 into the opening terminal panel. Its final frame matches the opening for
 continuous playback.
 
 In the closing sequence, the existing RoboBuilder heading descends into the
+sentence-case invitation, “Come build precise robots in RoboBuilder,” and
 credits, showing all 12 authors in the website’s order for a brief 1.5-second
-hold. The title and every author row then fold together into the terminal
+hold. The complete invitation and every author row then fold together into the terminal
 transition to complete the loop.
 
 The terminal prompt uses the NVIDIA eye symbol. A single left-to-right sheen
