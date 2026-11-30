@@ -22,11 +22,11 @@ into the opening terminal panel. Its final frame matches the opening for
 continuous playback.
 
 In the closing sequence, the existing RoboBuilder heading descends into the
-sentence-case invitation, “Come build precise robots” above “RoboBuilder,” and
-credits, showing all 12 authors in the website’s order for a brief one-second
-hold. The invitation and every author row recede together while a rounded card
-smoothly resizes into the opening terminal. Letterforms retain their proportions
-throughout the transition.
+sentence-case invitation, “Come build precise robots” above “RoboBuilder.”
+The invitation and all 12 authors enter with a downward motion. After a brief
+hold, the complete group gently compresses into a subdued green line, which
+opens into the terminal. The soft TV-off effect uses restrained glow and
+nearly constant width.
 
 The terminal prompt uses the NVIDIA eye symbol. A single left-to-right sheen
 passes across the completed prompt immediately before submission.
